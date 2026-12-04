@@ -1,0 +1,332 @@
+[
+ {
+  "site": "crowned",
+  "i": 1,
+  "url": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794179154/WhatsApp_Video_2026-11-08_at_17.49.30_1_mul0yt.mp4",
+  "probe": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_type": "video",
+     "width": 854,
+     "height": 480
+    },
+    {
+     "codec_type": "audio"
+    }
+   ],
+   "format": {
+    "duration": "50.623389"
+   }
+  }
+ },
+ {
+  "site": "crowned",
+  "i": 2,
+  "url": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794179149/WhatsApp_Video_2026-11-08_at_18.00.52hh_bbzbsk.mp4",
+  "probe": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_type": "video",
+     "width": 854,
+     "height": 480
+    },
+    {
+     "codec_type": "audio"
+    }
+   ],
+   "format": {
+    "duration": "30.542511"
+   }
+  }
+ },
+ {
+  "site": "crowned",
+  "i": 3,
+  "url": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794179144/WhatsApp_Video_2026-11-08_at_17.49.30_vckzjl.mp4",
+  "probe": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_type": "video",
+     "width": 854,
+     "height": 480
+    },
+    {
+     "codec_type": "audio"
+    }
+   ],
+   "format": {
+    "duration": "28.605200"
+   }
+  }
+ },
+ {
+  "site": "crowned",
+  "i": 4,
+  "url": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794179143/WhatsApp_Video_2026-11-08_at_18.00.52_l6hwwe.mp4",
+  "probe": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_type": "video",
+     "width": 854,
+     "height": 480
+    },
+    {
+     "codec_type": "audio"
+    }
+   ],
+   "format": {
+    "duration": "15.615750"
+   }
+  }
+ },
+ {
+  "site": "nccsd",
+  "i": 0,
+  "url": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794428945/WhatsApp_Video_2026-11-08_at_18.15.02_kagnbg.mp4",
+  "probe": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_type": "video",
+     "width": 854,
+     "height": 480
+    },
+    {
+     "codec_type": "audio"
+    }
+   ],
+   "format": {
+    "duration": "68.777583"
+   }
+  }
+ },
+ {
+  "site": "nccsd",
+  "i": 1,
+  "url": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794428830/WhatsApp_Video_2026-11-08_at_18.15.22_2_eh33ob.mp4",
+  "probe": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_type": "video",
+     "width": 480,
+     "height": 854
+    },
+    {
+     "codec_type": "audio"
+    }
+   ],
+   "format": {
+    "duration": "129.448646"
+   }
+  }
+ },
+ {
+  "site": "nccsd",
+  "i": 2,
+  "url": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794428814/WhatsApp_Video_2026-11-08_at_18.15.21_1_q2yis2.mp4",
+  "probe": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_type": "video",
+     "width": 854,
+     "height": 480
+    },
+    {
+     "codec_type": "audio"
+    }
+   ],
+   "format": {
+    "duration": "59.839063"
+   }
+  }
+ },
+ {
+  "site": "nccsd",
+  "i": 3,
+  "url": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794428788/WhatsApp_Video_2026-11-08_at_18.15.01_nrt5uy.mp4",
+  "probe": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_type": "video",
+     "width": 854,
+     "height": 480
+    },
+    {
+     "codec_type": "audio"
+    }
+   ],
+   "format": {
+    "duration": "58.674678"
+   }
+  }
+ },
+ {
+  "site": "nccsd",
+  "i": 4,
+  "url": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794428773/WhatsApp_Video_2026-11-08_at_18.15.22_j6n1bh.mp4",
+  "probe": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_type": "video",
+     "width": 854,
+     "height": 480
+    },
+    {
+     "codec_type": "audio"
+    }
+   ],
+   "format": {
+    "duration": "58.700104"
+   }
+  }
+ },
+ {
+  "site": "nccsd",
+  "i": 5,
+  "url": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794428760/WhatsApp_Video_2026-11-08_at_18.15.21_wqhosn.mp4",
+  "probe": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_type": "video",
+     "width": 480,
+     "height": 854
+    },
+    {
+     "codec_type": "audio"
+    }
+   ],
+   "format": {
+    "duration": "76.917444"
+   }
+  }
+ },
+ {
+  "site": "nccsd",
+  "i": 6,
+  "url": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794428740/WhatsApp_Video_2026-11-08_at_18.15.22_1_xrjdpx.mp4",
+  "probe": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_type": "video",
+     "width": 480,
+     "height": 854
+    },
+    {
+     "codec_type": "audio"
+    }
+   ],
+   "format": {
+    "duration": "68.781563"
+   }
+  }
+ },
+ {
+  "site": "cawap",
+  "i": 0,
+  "url": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794320904/WhatsApp_Video_2026-11-08_at_18.45.55_sdmsqf.mp4",
+  "probe": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_type": "video",
+     "width": 480,
+     "height": 854
+    },
+    {
+     "codec_type": "audio"
+    }
+   ],
+   "format": {
+    "duration": "115.704479"
+   }
+  }
+ },
+ {
+  "site": "cawap",
+  "i": 1,
+  "url": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794320903/WhatsApp_Video_2026-11-08_at_18.06.01_2_or9hfl.mp4",
+  "probe": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_type": "video",
+     "width": 854,
+     "height": 480
+    },
+    {
+     "codec_type": "audio"
+    }
+   ],
+   "format": {
+    "duration": "130.966042"
+   }
+  }
+ },
+ {
+  "site": "cawap",
+  "i": 2,
+  "url": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794320899/WhatsApp_Video_2026-11-08_at_18.45.52_1_xjc4mf.mp4",
+  "probe": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_type": "video",
+     "width": 480,
+     "height": 854
+    },
+    {
+     "codec_type": "audio"
+    }
+   ],
+   "format": {
+    "duration": "86.621563"
+   }
+  }
+ },
+ {
+  "site": "cawap",
+  "i": 3,
+  "url": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794320899/WhatsApp_Video_2026-11-08_at_18.45.51_oxebtu.mp4",
+  "probe": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_type": "video",
+     "width": 854,
+     "height": 480
+    },
+    {
+     "codec_type": "audio"
+    }
+   ],
+   "format": {
+    "duration": "98.677500"
+   }
+  }
+ }
+]
